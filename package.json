@@ -1,0 +1,26 @@
+{
+  "name": "seo-custom-content-strategist",
+  "version": "1.0.0",
+  "description": "SEO 맞춤형 블로그 콘텐츠 전략 콘솔 애플리케이션 - Google Gemini API 기반",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "seo",
+    "content-strategy",
+    "gemini",
+    "blog",
+    "eeat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^16.4.5",
+    "chalk": "^5.3.0"
+  }
+}
+
